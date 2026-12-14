@@ -1,0 +1,13 @@
+.active-tab {
+  background-color: #10b981;
+  color: #022c22;
+}
+
+.active-time {
+  background-color: #10b981;
+  color: #022c22;
+}
+
+tr:hover td {
+  background-color: rgba(30, 41, 59, 0.4);
+}

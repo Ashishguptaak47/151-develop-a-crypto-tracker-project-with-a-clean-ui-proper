@@ -1,0 +1,1 @@
+"""Crypto Tracker application package."""
